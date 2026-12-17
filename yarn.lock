@@ -39,10 +39,10 @@
   resolved "https://registry.yarnpkg.com/@colors/colors/-/colors-1.5.0.tgz#bb504579c1cae923e6576a4f5da43d25f97bdbd9"
   integrity sha512-ooWCrlZP11i8GImSjTHYHLkvFDP48nS4+204nGb1RiX/WXYHmJA2III9/e2DWVabCESdW7hBAEzHRqUn9OUVvQ==
 
-"@devcontainers/cli@^0.76.0":
-  version "0.76.0"
-  resolved "https://registry.yarnpkg.com/@devcontainers/cli/-/cli-0.76.0.tgz#34ec4832f8ad7612e3a4dfe05c787cde9f871f93"
-  integrity sha512-LeXAmduPfpr3dGp7A6536a9drqUOxr5qJ96eF/bnVgeJHapFFPP0ABmcZlF/gCNHwATIh29B0f3rGZJpgLVG/g==
+"@devcontainers/cli@^0.92.0":
+  version "0.92.0"
+  resolved "https://registry.yarnpkg.com/@devcontainers/cli/-/cli-0.92.0.tgz#14e56d565e0123a71aeb03d21120b320381400fb"
+  integrity sha512-rk3jJsealrtyrS7gl3tRFamgWHY9NHGxBcrHbszrJtJuT0rpXPaM+/Ko9fc1uJAv+yhq/BODW/OZupCJd7+pCA==
 
 "@isaacs/cliui@^8.0.2":
   version "8.0.2"
